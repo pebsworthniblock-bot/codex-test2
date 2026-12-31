@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF3DC"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- 木鱼身体 -->
+    <path
+        android:fillColor="#9C5A2E"
+        android:pathData="M54,30 C74,30 88,44 88,60 C88,76 74,86 54,86 C34,86 20,76 20,60 C20,44 34,30 54,30 Z" />
+    <path
+        android:fillColor="#C47A3D"
+        android:pathData="M54,35 C70,35 82,46 82,59 C82,72 70,80 54,80 C38,80 26,72 26,59 C26,46 38,35 54,35 Z" />
+    <!-- 木鱼的缝 -->
+    <path
+        android:fillColor="#4A2A16"
+        android:pathData="M28,62 C40,57 68,57 80,62 C68,67 40,67 28,62 Z" />
+    <!-- 顶部凸起 -->
+    <path
+        android:fillColor="#7A421F"
+        android:pathData="M42,32 a7,7 0 1,1 0.1,0 M66,32 a7,7 0 1,1 0.1,0" />
+    <!-- 木棒 -->
+    <path
+        android:fillColor="#6B3E1E"
+        android:pathData="M78,12 L86,18 L62,42 L56,36 Z" />
+    <path
+        android:fillColor="#E8B87A"
+        android:pathData="M56,36 a8,8 0 1,1 0.1,0" />
+</vector>
